@@ -53,7 +53,7 @@ public class ClassRecorder extends ClassVisitor
 
 	public ClassRecorder()
 	{
-		super(Opcodes.ASM7);
+		super(Opcodes.ASM9);
 	}
 
 	@Override

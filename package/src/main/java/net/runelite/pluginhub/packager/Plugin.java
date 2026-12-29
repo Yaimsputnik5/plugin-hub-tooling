@@ -831,7 +831,7 @@ public class Plugin implements Closeable
 
 					try
 					{
-						new ClassReader(classData).accept(new ClassVisitor(Opcodes.ASM7, builtinApi)
+						new ClassReader(classData).accept(new ClassVisitor(Opcodes.ASM9, builtinApi)
 						{
 							boolean extendsPlugin;
 							String name;
